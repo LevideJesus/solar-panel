@@ -2,7 +2,14 @@
   "version": 1,
   "author": "Levi de Jesus da Silva Francelino",
   "editor": "wokwi",
-  "parts": [ { "type": "wokwi-arduino-uno", "id": "uno", "top": 0, "left": 0, "attrs": {} } ],
-  "connections": [],
+  "parts": [
+    { "type": "wokwi-arduino-uno", "id": "uno", "top": 0.6, "left": -0.6, "attrs": {} },
+    { "type": "wokwi-potentiometer", "id": "pot1", "top": -126.1, "left": 19, "attrs": {} }
+  ],
+  "connections": [
+    [ "pot1:VCC", "uno:5V", "red", [ "v0" ] ],
+    [ "pot1:GND", "uno:GND.2", "black", [ "v9.6", "h268.8", "v278.4", "h-144" ] ],
+    [ "pot1:SIG", "uno:A0", "green", [ "v38.4", "h-67.6", "v249.6", "h220.8", "v-9.6" ] ]
+  ],
   "dependencies": {}
 }

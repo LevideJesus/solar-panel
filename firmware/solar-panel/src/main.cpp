@@ -7,7 +7,7 @@ void setup() {
 
 void loop() {
   int rawPanel = analogRead(A0);
-  Serial.println(rawPanel);
+  float panelVolts = rawPanel * (5.0/1023);
+  Serial.println(panelVolts);
   delay(1000); 
-
 }
